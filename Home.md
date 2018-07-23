@@ -5,6 +5,11 @@ Welcome to the Mobile_AI_TicTacToe wiki!
 This is a portfolio project to demonstrate proficiency in the Android mobile development framework. 
 Below are graphics from my app.
 
+***
+
+TicTacToe game that implements Artificial Intelligence search algorithm: MinMax algorithm with alpha-beta pruning. Working on setting up a multiplayer feature.
+
+
  ![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/hi_res_icon.jpg)
 
 ![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/home.jpg)
