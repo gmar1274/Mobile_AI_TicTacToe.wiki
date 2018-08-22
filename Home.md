@@ -14,12 +14,12 @@ TicTacToe game that implements Artificial Intelligence search algorithm: MinMax 
 Get it on the Google play store here: https://play.google.com/store/apps/details?id=ai.portfolio.dev.project.app.com.tictactoe 
 
 
- ![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/hi_res_icon.jpg)
+ ![](https://github.com/gmar1274/Mobile_AI_TicTacToe/google_play_store_assests/hi_res_icon.jpg)
 
-![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/home.jpg)
+![](https://github.com/gmar1274/Mobile_AI_TicTacToe/google_play_store_assests/home.jpg)
 
-![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/game.jpg)
+![](https://github.com/gmar1274/Mobile_AI_TicTacToe/google_play_store_assests/game.jpg)
 
-![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/game2.jpg)
+![](https://github.com/gmar1274/Mobile_AI_TicTacToe/google_play_store_assests/game2.jpg)
 
-![](https://github.com/gmar1274/Mobile_AI_TicTacToe/blob/master/app/src/main/res/google_play_store_assests/game3.jpg)
+![](https://github.com/gmar1274/Mobile_AI_TicTacToe/google_play_store_assests/game3.jpg)
